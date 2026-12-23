@@ -6,7 +6,12 @@ This is the only public MahdiStudio repository. App source code, design files, s
 
 ## Published pages
 
-No active legal pages are published yet. Smart Scanner - MST privacy policy and terms will be added here before its Google Play release.
+- **Smart Scanner - MST**
+  - Privacy Policy: `smartscanner/privacy.html`
+  - Terms of Use: `smartscanner/terms.html`
+  - Third-party notices: `smartscanner/third-party-notices.html`
+
+Published at https://mahdifne.github.io/mahdistudio-legal/.
 
 ## Legacy pages
 
