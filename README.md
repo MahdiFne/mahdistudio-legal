@@ -10,6 +10,8 @@ This is the only public MahdiStudio repository. App source code, design files, s
   - Privacy Policy: `smartscanner/privacy.html`
   - Terms of Use: `smartscanner/terms.html`
   - Third-party notices: `smartscanner/third-party-notices.html`
+- **Mahdi Ads MCP**
+  - Privacy Policy: `mahdi-ads-mcp/privacy.html`
 
 Published at https://mahdifne.github.io/mahdistudio-legal/.
 
